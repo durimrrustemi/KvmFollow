@@ -1,0 +1,5 @@
+# build output and runtime files
+mac/KvmFollow
+mac/build.err
+*.log
+.DS_Store
